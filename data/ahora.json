@@ -1,13 +1,13 @@
 {
- "generado_utc": "2026-11-28T17:48Z",
+ "generado_utc": "2026-11-28T18:52Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 281730Z 00000KT CAVOK 16/09 Q1022",
-  "hora_utc": "2026-11-28T17:30Z",
+  "texto": "METAR GEML 281830Z 00000KT CAVOK 15/09 Q1022",
+  "hora_utc": "2026-11-28T18:30Z",
   "descifrado": [
    "Viento: en calma.",
    "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 16 °C, punto de rocío 9 °C.",
+   "Temperatura 15 °C, punto de rocío 9 °C.",
    "Presión (QNH): 1022 hPa."
   ]
  },
