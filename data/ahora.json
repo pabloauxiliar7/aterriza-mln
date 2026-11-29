@@ -1,15 +1,14 @@
 {
- "generado_utc": "2026-11-29T17:49Z",
+ "generado_utc": "2026-11-29T18:54Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 291730Z 00000KT 9999 SCT030 17/09 Q1024",
-  "hora_utc": "2026-11-29T17:30Z",
+  "texto": "METAR GEML 291830Z 28003KT CAVOK 15/09 Q1025",
+  "hora_utc": "2026-11-29T18:30Z",
   "descifrado": [
-   "Viento: en calma.",
-   "Visibilidad: 10 km o más.",
-   "Nubes: nubes dispersas a 3.000 ft.",
-   "Temperatura 17 °C, punto de rocío 9 °C.",
-   "Presión (QNH): 1024 hPa."
+   "Viento: del 280° a 3 kt.",
+   "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
+   "Temperatura 15 °C, punto de rocío 9 °C.",
+   "Presión (QNH): 1025 hPa."
   ]
  },
  "semaforo": {
@@ -25,24 +24,24 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 0,
+   "cruzado": 2,
    "cara": 0,
-   "cola": 0,
+   "cola": 2,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
-   "cola_max": 0
+   "cruzado_max": 2,
+   "cola_max": 2
   },
   {
    "pista": "33",
-   "cruzado": 0,
-   "cara": 0,
+   "cruzado": 2,
+   "cara": 2,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
+   "cruzado_max": 2,
    "cola_max": 0
   }
  ],
