@@ -1,14 +1,15 @@
 {
- "generado_utc": "2026-11-29T22:50Z",
+ "generado_utc": "2026-11-29T23:49Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 292230Z AUTO 28003KT CAVOK 13/10 Q1026",
-  "hora_utc": "2026-11-29T22:30Z",
+  "texto": "METAR GEML 292330Z AUTO VRB02KT 9999 FEW026 11/10 Q1026",
+  "hora_utc": "2026-11-29T23:30Z",
   "descifrado": [
    "Parte automático (sin observador).",
-   "Viento: del 280° a 3 kt.",
-   "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 13 °C, punto de rocío 10 °C.",
+   "Viento: de dirección variable, 2 kt.",
+   "Visibilidad: 10 km o más.",
+   "Nubes: pocas nubes a 2.600 ft.",
+   "Temperatura 11 °C, punto de rocío 10 °C.",
    "Presión (QNH): 1026 hPa."
   ]
  },
@@ -37,13 +38,13 @@
   {
    "pista": "33",
    "cruzado": 2,
-   "cara": 2,
-   "cola": 0,
+   "cara": 0,
+   "cola": 2,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
    "cruzado_max": 2,
-   "cola_max": 0
+   "cola_max": 2
   }
  ],
  "viento_evaluado": false,
