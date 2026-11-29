@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-11-29T06:00Z",
+ "generado_utc": "2026-11-29T07:13Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 290530Z 28003KT 260V320 9999 FEW020 11/10 Q1023",
-  "hora_utc": "2026-11-29T05:30Z",
+  "texto": "METAR GEML 290700Z 28004KT 260V330 9999 FEW020 11/09 Q1023",
+  "hora_utc": "2026-11-29T07:00Z",
   "descifrado": [
-   "Viento: del 280° a 3 kt (cambiando entre 260° y 320°).",
+   "Viento: del 280° a 4 kt (cambiando entre 260° y 330°).",
    "Visibilidad: 10 km o más.",
    "Nubes: pocas nubes a 2.000 ft.",
-   "Temperatura 11 °C, punto de rocío 10 °C.",
+   "Temperatura 11 °C, punto de rocío 9 °C.",
    "Presión (QNH): 1023 hPa."
   ]
  },
@@ -25,24 +25,24 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 2,
+   "cruzado": 3,
    "cara": 0,
-   "cola": 2,
+   "cola": 3,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 2,
-   "cola_max": 2
+   "cruzado_max": 3,
+   "cola_max": 3
   },
   {
    "pista": "33",
-   "cruzado": 2,
-   "cara": 2,
+   "cruzado": 3,
+   "cara": 3,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 2,
+   "cruzado_max": 3,
    "cola_max": 0
   }
  ],
