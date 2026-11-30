@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-29T23:49Z",
+ "generado_utc": "2026-11-30T01:16Z",
  "oaci": "GEML",
  "taf": {
   "texto": "TAF GEML 292300Z 3000/3024 VRB03KT CAVOK TX19/3014Z TN12/3006Z PROB30 TEMPO 3002/3008 4000 BR BKN014",
@@ -8,13 +8,6 @@
   "hasta_utc": "2026-12-01T00:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-11-30T00:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
   {
    "inicio_utc": "2026-11-30T01:00Z",
    "estado": "verde",
