@@ -1,26 +1,25 @@
 {
- "generado_utc": "2026-11-30T04:17Z",
+ "generado_utc": "2026-11-30T05:51Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 300400Z AUTO VRB02KT 9999 BKN029 BKN037 12/11 Q1025",
-  "hora_utc": "2026-11-30T04:00Z",
+  "texto": "METAR GEML 300530Z VRB02KT 9999 FEW030 12/10 Q1025",
+  "hora_utc": "2026-11-30T05:30Z",
   "descifrado": [
-   "Parte automático (sin observador).",
    "Viento: de dirección variable, 2 kt.",
    "Visibilidad: 10 km o más.",
-   "Nubes: nuboso a 2.900 ft; nuboso a 3.700 ft.",
-   "Temperatura 12 °C, punto de rocío 11 °C.",
+   "Nubes: pocas nubes a 3.000 ft.",
+   "Temperatura 12 °C, punto de rocío 10 °C.",
    "Presión (QNH): 1025 hPa."
   ]
  },
  "semaforo": {
   "estado": "verde",
   "texto": "Por encima de los mínimos",
-  "motivo": "Techo 2.900 ft y visibilidad 10 km o más.",
+  "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
   "procedimiento": "VOR A (en circuito)",
   "causas": []
  },
- "techo_ft": 2900,
+ "techo_ft": null,
  "techo_conocido": true,
  "visibilidad_m": 10000,
  "viento_por_pista": [
