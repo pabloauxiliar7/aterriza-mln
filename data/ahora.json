@@ -1,15 +1,15 @@
 {
- "generado_utc": "2026-12-06T10:50Z",
+ "generado_utc": "2026-12-06T19:13Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 061030Z 17004KT 130V200 9999 FEW020 SCT035 17/11 Q1027",
-  "hora_utc": "2026-12-06T10:30Z",
+  "texto": "METAR GEML 061900Z 12004KT 090V160 9999 FEW018 16/08 Q1026",
+  "hora_utc": "2026-12-06T19:00Z",
   "descifrado": [
-   "Viento: del 170° a 4 kt (cambiando entre 130° y 200°).",
+   "Viento: del 120° a 4 kt (cambiando entre 090° y 160°).",
    "Visibilidad: 10 km o más.",
-   "Nubes: pocas nubes a 2.000 ft; nubes dispersas a 3.500 ft.",
-   "Temperatura 17 °C, punto de rocío 11 °C.",
-   "Presión (QNH): 1027 hPa."
+   "Nubes: pocas nubes a 1.800 ft.",
+   "Temperatura 16 °C, punto de rocío 8 °C.",
+   "Presión (QNH): 1026 hPa."
   ]
  },
  "semaforo": {
