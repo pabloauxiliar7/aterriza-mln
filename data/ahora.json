@@ -1,15 +1,15 @@
 {
- "generado_utc": "2026-12-06T02:15Z",
+ "generado_utc": "2026-12-06T10:50Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 060200Z AUTO 29003KT 260V010 CAVOK 11/08 Q1026",
-  "hora_utc": "2026-12-06T02:00Z",
+  "texto": "METAR GEML 061030Z 17004KT 130V200 9999 FEW020 SCT035 17/11 Q1027",
+  "hora_utc": "2026-12-06T10:30Z",
   "descifrado": [
-   "Parte automático (sin observador).",
-   "Viento: del 290° a 3 kt (cambiando entre 260° y 010°).",
-   "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 11 °C, punto de rocío 8 °C.",
-   "Presión (QNH): 1026 hPa."
+   "Viento: del 170° a 4 kt (cambiando entre 130° y 200°).",
+   "Visibilidad: 10 km o más.",
+   "Nubes: pocas nubes a 2.000 ft; nubes dispersas a 3.500 ft.",
+   "Temperatura 17 °C, punto de rocío 11 °C.",
+   "Presión (QNH): 1027 hPa."
   ]
  },
  "semaforo": {
@@ -26,24 +26,24 @@
   {
    "pista": "15",
    "cruzado": 2,
-   "cara": 0,
-   "cola": 2,
-   "cruzado_racha": null,
-   "cara_racha": null,
-   "cola_racha": null,
-   "cruzado_max": 2,
-   "cola_max": 2
-  },
-  {
-   "pista": "33",
-   "cruzado": 2,
-   "cara": 2,
+   "cara": 4,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
    "cruzado_max": 2,
    "cola_max": 0
+  },
+  {
+   "pista": "33",
+   "cruzado": 2,
+   "cara": 0,
+   "cola": 4,
+   "cruzado_racha": null,
+   "cara_racha": null,
+   "cola_racha": null,
+   "cruzado_max": 2,
+   "cola_max": 4
   }
  ],
  "viento_evaluado": false,
