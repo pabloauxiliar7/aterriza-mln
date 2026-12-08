@@ -1,15 +1,16 @@
 {
- "generado_utc": "2026-12-07T10:29Z",
+ "generado_utc": "2026-12-08T00:00Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 071000Z 10001KT 9999 SCT023 18/13 Q1028",
-  "hora_utc": "2026-12-07T10:00Z",
+  "texto": "METAR GEML 072330Z AUTO 10008KT 070V130 9999 FEW030 17/10 Q1030",
+  "hora_utc": "2026-12-07T23:30Z",
   "descifrado": [
-   "Viento: del 100° a 1 kt.",
+   "Parte automático (sin observador).",
+   "Viento: del 100° a 8 kt (cambiando entre 070° y 130°).",
    "Visibilidad: 10 km o más.",
-   "Nubes: nubes dispersas a 2.300 ft.",
-   "Temperatura 18 °C, punto de rocío 13 °C.",
-   "Presión (QNH): 1028 hPa."
+   "Nubes: pocas nubes a 3.000 ft.",
+   "Temperatura 17 °C, punto de rocío 10 °C.",
+   "Presión (QNH): 1030 hPa."
   ]
  },
  "semaforo": {
@@ -25,25 +26,25 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 1,
-   "cara": 1,
+   "cruzado": 6,
+   "cara": 5,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 1,
+   "cruzado_max": 6,
    "cola_max": 0
   },
   {
    "pista": "33",
-   "cruzado": 1,
+   "cruzado": 6,
    "cara": 0,
-   "cola": 1,
+   "cola": 5,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 1,
-   "cola_max": 1
+   "cruzado_max": 6,
+   "cola_max": 5
   }
  ],
  "viento_evaluado": false,
