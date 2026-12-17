@@ -1,48 +1,49 @@
 {
- "generado_utc": "2026-12-17T02:17Z",
+ "generado_utc": "2026-12-17T08:48Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 170200Z AUTO 00000KT CAVOK 12/06 Q1021",
-  "hora_utc": "2026-12-17T02:00Z",
+  "texto": "METAR GEML 170830Z 28011KT 230V320 9999 -DZ FEW020 BKN035 16/12 Q1020",
+  "hora_utc": "2026-12-17T08:30Z",
   "descifrado": [
-   "Parte automático (sin observador).",
-   "Viento: en calma.",
-   "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 12 °C, punto de rocío 6 °C.",
-   "Presión (QNH): 1021 hPa."
+   "Viento: del 280° a 11 kt (cambiando entre 230° y 320°).",
+   "Visibilidad: 10 km o más.",
+   "Tiempo: llovizna débil.",
+   "Nubes: pocas nubes a 2.000 ft; nuboso a 3.500 ft.",
+   "Temperatura 16 °C, punto de rocío 12 °C.",
+   "Presión (QNH): 1020 hPa."
   ]
  },
  "semaforo": {
   "estado": "verde",
   "texto": "Por encima de los mínimos",
-  "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+  "motivo": "Techo 3.500 ft y visibilidad 10 km o más.",
   "procedimiento": "VOR A (en circuito)",
   "causas": []
  },
- "techo_ft": null,
+ "techo_ft": 3500,
  "techo_conocido": true,
  "visibilidad_m": 10000,
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 0,
+   "cruzado": 8,
    "cara": 0,
-   "cola": 0,
+   "cola": 8,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
-   "cola_max": 0
+   "cruzado_max": 8,
+   "cola_max": 8
   },
   {
    "pista": "33",
-   "cruzado": 0,
-   "cara": 0,
+   "cruzado": 8,
+   "cara": 8,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
+   "cruzado_max": 8,
    "cola_max": 0
   }
  ],
