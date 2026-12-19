@@ -1,15 +1,14 @@
 {
- "generado_utc": "2026-12-19T00:24Z",
+ "generado_utc": "2026-12-19T05:41Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 190000Z AUTO 32001KT CAVOK 13/07 Q1018",
-  "hora_utc": "2026-12-19T00:00Z",
+  "texto": "METAR GEML 190530Z VRB01KT CAVOK 13/07 Q1016",
+  "hora_utc": "2026-12-19T05:30Z",
   "descifrado": [
-   "Parte automático (sin observador).",
-   "Viento: del 320° a 1 kt.",
+   "Viento: de dirección variable, 1 kt.",
    "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
    "Temperatura 13 °C, punto de rocío 7 °C.",
-   "Presión (QNH): 1018 hPa."
+   "Presión (QNH): 1016 hPa."
   ]
  },
  "semaforo": {
@@ -25,25 +24,25 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 0,
+   "cruzado": 1,
    "cara": 0,
    "cola": 1,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
+   "cruzado_max": 1,
    "cola_max": 1
   },
   {
    "pista": "33",
-   "cruzado": 0,
-   "cara": 1,
-   "cola": 0,
+   "cruzado": 1,
+   "cara": 0,
+   "cola": 1,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 0,
-   "cola_max": 0
+   "cruzado_max": 1,
+   "cola_max": 1
   }
  ],
  "viento_evaluado": false,
