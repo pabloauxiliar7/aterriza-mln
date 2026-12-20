@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19T23:27Z",
+ "generado_utc": "2026-12-20T02:19Z",
  "oaci": "GEML",
  "taf": {
   "texto": "TAF GEML 192300Z 2000/2024 29020G35KT 9999 BKN020 BKN050 TX19/2014Z TN13/2006Z TEMPO 2000/2024 28028G45KT TEMPO 2000/2005 4000 RA BR BKN010 PROB30 TEMPO 2005/2012 RA",
@@ -8,50 +8,6 @@
   "hasta_utc": "2026-12-21T00:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-12-20T00:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 RA BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T01:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 RA BR BKN010"
-    }
-   ]
-  },
   {
    "inicio_utc": "2026-12-20T02:00Z",
    "estado": "verde",
