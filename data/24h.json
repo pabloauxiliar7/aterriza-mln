@@ -1,145 +1,13 @@
 {
- "generado_utc": "2026-12-20T02:19Z",
+ "generado_utc": "2026-12-20T08:42Z",
  "oaci": "GEML",
  "taf": {
-  "texto": "TAF GEML 192300Z 2000/2024 29020G35KT 9999 BKN020 BKN050 TX19/2014Z TN13/2006Z TEMPO 2000/2024 28028G45KT TEMPO 2000/2005 4000 RA BR BKN010 PROB30 TEMPO 2005/2012 RA",
-  "emision_utc": "2026-12-19T23:00Z",
-  "desde_utc": "2026-12-20T00:00Z",
-  "hasta_utc": "2026-12-21T00:00Z"
+  "texto": "TAF GEML 200500Z 2006/2106 29020G35KT 9999 BKN020 BKN050 TX19/2014Z TN13/2006Z PROB40 TEMPO 2006/2106 28028G45KT",
+  "emision_utc": "2026-12-20T05:00Z",
+  "desde_utc": "2026-12-20T06:00Z",
+  "hasta_utc": "2026-12-21T06:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-12-20T02:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 RA BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T03:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 RA BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T04:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 RA BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T05:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T06:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-20T07:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
-    }
-   ]
-  },
   {
    "inicio_utc": "2026-12-20T08:00Z",
    "estado": "verde",
@@ -147,18 +15,11 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
      "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
     }
    ]
   },
@@ -169,18 +30,11 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
      "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
     }
    ]
   },
@@ -191,18 +45,11 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
      "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
     }
    ]
   },
@@ -213,18 +60,11 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
      "grupos": "28028G45KT"
-    },
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
-     "grupos": "RA"
     }
    ]
   },
@@ -235,7 +75,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -250,7 +90,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -265,7 +105,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -280,7 +120,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -295,7 +135,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -310,7 +150,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -325,7 +165,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -340,7 +180,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -355,7 +195,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -370,7 +210,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -385,7 +225,7 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
@@ -400,7 +240,97 @@
    "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
    "posibles": [
     {
-     "tipo": "Temporal",
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T00:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T01:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T02:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T03:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T04:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+     "grupos": "28028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-21T05:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
      "estado": "verde",
      "texto": "Por encima de los mínimos",
      "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
