@@ -1,49 +1,48 @@
 {
- "generado_utc": "2026-12-21T01:58Z",
+ "generado_utc": "2026-12-21T08:45Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 210130Z AUTO 30017G32KT 270V350 9999 FEW039 SCT046 BKN050 15/07 Q1023",
-  "hora_utc": "2026-12-21T01:30Z",
+  "texto": "METAR GEML 210830Z 31014G27KT 270V340 9999 FEW022 BKN030 15/09 Q1025",
+  "hora_utc": "2026-12-21T08:30Z",
   "descifrado": [
-   "Parte automático (sin observador).",
-   "Viento: del 300° a 17 kt, con ráfagas de 32 kt (cambiando entre 270° y 350°).",
+   "Viento: del 310° a 14 kt, con ráfagas de 27 kt (cambiando entre 270° y 340°).",
    "Visibilidad: 10 km o más.",
-   "Nubes: pocas nubes a 3.900 ft; nubes dispersas a 4.600 ft; nuboso a 5.000 ft.",
-   "Temperatura 15 °C, punto de rocío 7 °C.",
-   "Presión (QNH): 1023 hPa."
+   "Nubes: pocas nubes a 2.200 ft; nuboso a 3.000 ft.",
+   "Temperatura 15 °C, punto de rocío 9 °C.",
+   "Presión (QNH): 1025 hPa."
   ]
  },
  "semaforo": {
   "estado": "verde",
   "texto": "Por encima de los mínimos",
-  "motivo": "Techo 5.000 ft y visibilidad 10 km o más.",
+  "motivo": "Techo 3.000 ft y visibilidad 10 km o más.",
   "procedimiento": "VOR A (en circuito)",
   "causas": []
  },
- "techo_ft": 5000,
+ "techo_ft": 3000,
  "techo_conocido": true,
  "visibilidad_m": 10000,
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 8,
+   "cruzado": 4,
    "cara": 0,
-   "cola": 15,
-   "cruzado_racha": 15,
+   "cola": 13,
+   "cruzado_racha": 8,
    "cara_racha": 0,
-   "cola_racha": 29,
-   "cruzado_max": 15,
-   "cola_max": 29
+   "cola_racha": 26,
+   "cruzado_max": 8,
+   "cola_max": 26
   },
   {
    "pista": "33",
-   "cruzado": 8,
-   "cara": 15,
+   "cruzado": 4,
+   "cara": 13,
    "cola": 0,
-   "cruzado_racha": 15,
-   "cara_racha": 29,
+   "cruzado_racha": 8,
+   "cara_racha": 26,
    "cola_racha": 0,
-   "cruzado_max": 15,
+   "cruzado_max": 8,
    "cola_max": 0
   }
  ],
