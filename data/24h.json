@@ -1,94 +1,13 @@
 {
- "generado_utc": "2026-12-21T18:51Z",
+ "generado_utc": "2026-12-22T01:19Z",
  "oaci": "GEML",
  "taf": {
-  "texto": "TAF GEML 211700Z 2118/2218 27022G35KT 9999 FEW015 SCT030 TX18/2214Z TN13/2206Z PROB40 TEMPO 2118/2119 28028G45KT PROB30 TEMPO 2122/2206 4000 DZ BR BKN010 PROB40 TEMPO 2208/2218 29028G45KT",
-  "emision_utc": "2026-12-21T17:00Z",
-  "desde_utc": "2026-12-21T18:00Z",
-  "hasta_utc": "2026-12-22T18:00Z"
+  "texto": "TAF GEML 212300Z 2200/2224 27022G35KT CAVOK TX18/2214Z TN13/2206Z PROB30 TEMPO 2200/2206 4000 DZ BR BKN010 PROB40 TEMPO 2208/2219 29028G45KT",
+  "emision_utc": "2026-12-21T23:00Z",
+  "desde_utc": "2026-12-22T00:00Z",
+  "hasta_utc": "2026-12-23T00:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-12-21T18:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal, probabilidad 40 %",
-     "estado": "verde",
-     "texto": "Por encima de los mínimos",
-     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-     "grupos": "28028G45KT"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-21T19:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-21T20:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-21T21:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-21T22:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 DZ BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-21T23:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 DZ BR BKN010"
-    }
-   ]
-  },
-  {
-   "inicio_utc": "2026-12-22T00:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": [
-    {
-     "tipo": "Temporal, probabilidad 30 %",
-     "estado": "ambar",
-     "texto": "Condiciones marginales",
-     "motivo": "Techo 1.000 ft, cerca del mínimo de 1.000 ft.",
-     "grupos": "4000 DZ BR BKN010"
-    }
-   ]
-  },
   {
    "inicio_utc": "2026-12-22T01:00Z",
    "estado": "verde",
@@ -327,6 +246,56 @@
      "grupos": "29028G45KT"
     }
    ]
+  },
+  {
+   "inicio_utc": "2026-12-22T18:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 40 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "29028G45KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-22T19:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-22T20:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-22T21:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-22T22:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-22T23:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
   }
  ]
 }
