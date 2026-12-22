@@ -1,15 +1,15 @@
 {
- "generado_utc": "2026-12-22T15:48Z",
+ "generado_utc": "2026-12-22T21:24Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 221530Z 31026G46KT 270V340 9999 FEW035 18/11 Q1015",
-  "hora_utc": "2026-12-22T15:30Z",
+  "texto": "METAR GEML 222100Z 32017G29KT 270V340 9999 FEW018 17/13 Q1020",
+  "hora_utc": "2026-12-22T21:00Z",
   "descifrado": [
-   "Viento: del 310° a 26 kt, con ráfagas de 46 kt (cambiando entre 270° y 340°).",
+   "Viento: del 320° a 17 kt, con ráfagas de 29 kt (cambiando entre 270° y 340°).",
    "Visibilidad: 10 km o más.",
-   "Nubes: pocas nubes a 3.500 ft.",
-   "Temperatura 18 °C, punto de rocío 11 °C.",
-   "Presión (QNH): 1015 hPa."
+   "Nubes: pocas nubes a 1.800 ft.",
+   "Temperatura 17 °C, punto de rocío 13 °C.",
+   "Presión (QNH): 1020 hPa."
   ]
  },
  "semaforo": {
@@ -25,24 +25,24 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 8,
+   "cruzado": 2,
    "cara": 0,
-   "cola": 25,
-   "cruzado_racha": 13,
+   "cola": 17,
+   "cruzado_racha": 4,
    "cara_racha": 0,
-   "cola_racha": 44,
-   "cruzado_max": 13,
-   "cola_max": 44
+   "cola_racha": 29,
+   "cruzado_max": 4,
+   "cola_max": 29
   },
   {
    "pista": "33",
-   "cruzado": 8,
-   "cara": 25,
+   "cruzado": 2,
+   "cara": 17,
    "cola": 0,
-   "cruzado_racha": 13,
-   "cara_racha": 44,
+   "cruzado_racha": 4,
+   "cara_racha": 29,
    "cola_racha": 0,
-   "cruzado_max": 13,
+   "cruzado_max": 4,
    "cola_max": 0
   }
  ],
