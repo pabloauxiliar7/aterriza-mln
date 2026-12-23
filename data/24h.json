@@ -1,48 +1,13 @@
 {
- "generado_utc": "2026-12-23T16:29Z",
+ "generado_utc": "2026-12-23T21:31Z",
  "oaci": "GEML",
  "taf": {
-  "texto": "TAF GEML 231100Z 2312/2412 10009KT 9999 FEW020 TX17/2312Z TN11/2406Z PROB30 TEMPO 2312/2315 07015G27KT",
-  "emision_utc": "2026-12-23T11:00Z",
-  "desde_utc": "2026-12-23T12:00Z",
-  "hasta_utc": "2026-12-24T12:00Z"
+  "texto": "TAF GEML 231700Z 2318/2418 12009KT 9999 FEW020 TX17/2412Z TN11/2406Z PROB30 TEMPO 2413/2418 07015G25KT",
+  "emision_utc": "2026-12-23T17:00Z",
+  "desde_utc": "2026-12-23T18:00Z",
+  "hasta_utc": "2026-12-24T18:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-12-23T16:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-23T17:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-23T18:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-23T19:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-23T20:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
   {
    "inicio_utc": "2026-12-23T21:00Z",
    "estado": "verde",
@@ -147,6 +112,88 @@
    "texto": "Por encima de los mínimos",
    "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
    "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-24T12:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": []
+  },
+  {
+   "inicio_utc": "2026-12-24T13:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 30 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "07015G25KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-24T14:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 30 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "07015G25KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-24T15:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 30 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "07015G25KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-24T16:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 30 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "07015G25KT"
+    }
+   ]
+  },
+  {
+   "inicio_utc": "2026-12-24T17:00Z",
+   "estado": "verde",
+   "texto": "Por encima de los mínimos",
+   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+   "posibles": [
+    {
+     "tipo": "Temporal, probabilidad 30 %",
+     "estado": "verde",
+     "texto": "Por encima de los mínimos",
+     "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
+     "grupos": "07015G25KT"
+    }
+   ]
   }
  ]
 }
