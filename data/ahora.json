@@ -1,15 +1,15 @@
 {
- "generado_utc": "2026-12-26T23:35Z",
+ "generado_utc": "2026-12-27T02:50Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 262300Z AUTO VRB01KT CAVOK 10/02 Q1029",
-  "hora_utc": "2026-12-26T23:00Z",
+  "texto": "METAR GEML 270230Z AUTO VRB01KT CAVOK 10/M01 Q1028",
+  "hora_utc": "2026-12-27T02:30Z",
   "descifrado": [
    "Parte automático (sin observador).",
    "Viento: de dirección variable, 1 kt.",
    "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 10 °C, punto de rocío 2 °C.",
-   "Presión (QNH): 1029 hPa."
+   "Temperatura 10 °C, punto de rocío -1 °C.",
+   "Presión (QNH): 1028 hPa."
   ]
  },
  "semaforo": {

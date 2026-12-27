@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-26T23:35Z",
+ "generado_utc": "2026-12-27T02:50Z",
  "oaci": "GEML",
  "taf": {
   "texto": "TAF GEML 262300Z 2700/2724 27004KT CAVOK TX21/2714Z TN11/2706Z",
@@ -8,20 +8,6 @@
   "hasta_utc": "2026-12-28T00:00Z"
  },
  "horas": [
-  {
-   "inicio_utc": "2026-12-27T00:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
-  {
-   "inicio_utc": "2026-12-27T01:00Z",
-   "estado": "verde",
-   "texto": "Por encima de los mínimos",
-   "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
-   "posibles": []
-  },
   {
    "inicio_utc": "2026-12-27T02:00Z",
    "estado": "verde",
