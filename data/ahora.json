@@ -1,13 +1,14 @@
 {
- "generado_utc": "2026-12-30T22:25Z",
+ "generado_utc": "2026-12-31T03:00Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 302200Z 27006KT 220V300 CAVOK 16/09 Q1021",
-  "hora_utc": "2026-12-30T22:00Z",
+  "texto": "METAR GEML 310230Z AUTO 00000KT CAVOK 12/08 Q1021",
+  "hora_utc": "2026-12-31T02:30Z",
   "descifrado": [
-   "Viento: del 270° a 6 kt (cambiando entre 220° y 300°).",
+   "Parte automático (sin observador).",
+   "Viento: en calma.",
    "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
-   "Temperatura 16 °C, punto de rocío 9 °C.",
+   "Temperatura 12 °C, punto de rocío 8 °C.",
    "Presión (QNH): 1021 hPa."
   ]
  },
@@ -24,24 +25,24 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 5,
+   "cruzado": 0,
    "cara": 0,
-   "cola": 3,
-   "cruzado_racha": null,
-   "cara_racha": null,
-   "cola_racha": null,
-   "cruzado_max": 5,
-   "cola_max": 3
-  },
-  {
-   "pista": "33",
-   "cruzado": 5,
-   "cara": 3,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 5,
+   "cruzado_max": 0,
+   "cola_max": 0
+  },
+  {
+   "pista": "33",
+   "cruzado": 0,
+   "cara": 0,
+   "cola": 0,
+   "cruzado_racha": null,
+   "cara_racha": null,
+   "cola_racha": null,
+   "cruzado_max": 0,
    "cola_max": 0
   }
  ],
