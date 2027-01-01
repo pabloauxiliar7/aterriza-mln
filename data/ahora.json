@@ -1,15 +1,14 @@
 {
- "generado_utc": "2027-01-01T07:34Z",
+ "generado_utc": "2027-01-01T16:01Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 010700Z 26004KT 200V300 9999 FEW035 12/06 Q1025",
-  "hora_utc": "2027-01-01T07:00Z",
+  "texto": "METAR GEML 011530Z 30011KT 260V350 CAVOK 15/07 Q1023",
+  "hora_utc": "2027-01-01T15:30Z",
   "descifrado": [
-   "Viento: del 260° a 4 kt (cambiando entre 200° y 300°).",
-   "Visibilidad: 10 km o más.",
-   "Nubes: pocas nubes a 3.500 ft.",
-   "Temperatura 12 °C, punto de rocío 6 °C.",
-   "Presión (QNH): 1025 hPa."
+   "Viento: del 300° a 11 kt (cambiando entre 260° y 350°).",
+   "CAVOK: visibilidad de 10 km o más, sin nubes por debajo de 5.000 ft y sin fenómenos significativos.",
+   "Temperatura 15 °C, punto de rocío 7 °C.",
+   "Presión (QNH): 1023 hPa."
   ]
  },
  "semaforo": {
@@ -25,24 +24,24 @@
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 4,
+   "cruzado": 5,
    "cara": 0,
-   "cola": 2,
+   "cola": 10,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 4,
-   "cola_max": 2
+   "cruzado_max": 5,
+   "cola_max": 10
   },
   {
    "pista": "33",
-   "cruzado": 4,
-   "cara": 2,
+   "cruzado": 5,
+   "cara": 10,
    "cola": 0,
    "cruzado_racha": null,
    "cara_racha": null,
    "cola_racha": null,
-   "cruzado_max": 4,
+   "cruzado_max": 5,
    "cola_max": 0
   }
  ],
