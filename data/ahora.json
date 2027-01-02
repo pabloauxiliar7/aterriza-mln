@@ -1,49 +1,48 @@
 {
- "generado_utc": "2027-01-02T02:54Z",
+ "generado_utc": "2027-01-02T10:11Z",
  "oaci": "GEML",
  "metar": {
-  "texto": "METAR GEML 020230Z AUTO 29014KT 250V340 9999 BKN020 14/09 Q1022",
-  "hora_utc": "2027-01-02T02:30Z",
+  "texto": "METAR GEML 021000Z 29016G29KT 240V330 9999 SCT024 16/09 Q1023",
+  "hora_utc": "2027-01-02T10:00Z",
   "descifrado": [
-   "Parte automático (sin observador).",
-   "Viento: del 290° a 14 kt (cambiando entre 250° y 340°).",
+   "Viento: del 290° a 16 kt, con ráfagas de 29 kt (cambiando entre 240° y 330°).",
    "Visibilidad: 10 km o más.",
-   "Nubes: nuboso a 2.000 ft.",
-   "Temperatura 14 °C, punto de rocío 9 °C.",
-   "Presión (QNH): 1022 hPa."
+   "Nubes: nubes dispersas a 2.400 ft.",
+   "Temperatura 16 °C, punto de rocío 9 °C.",
+   "Presión (QNH): 1023 hPa."
   ]
  },
  "semaforo": {
   "estado": "verde",
   "texto": "Por encima de los mínimos",
-  "motivo": "Techo 2.000 ft y visibilidad 10 km o más.",
+  "motivo": "Sin techo de nubes y visibilidad 10 km o más.",
   "procedimiento": "VOR A (en circuito)",
   "causas": []
  },
- "techo_ft": 2000,
+ "techo_ft": null,
  "techo_conocido": true,
  "visibilidad_m": 10000,
  "viento_por_pista": [
   {
    "pista": "15",
-   "cruzado": 8,
+   "cruzado": 10,
    "cara": 0,
-   "cola": 11,
-   "cruzado_racha": null,
-   "cara_racha": null,
-   "cola_racha": null,
-   "cruzado_max": 8,
-   "cola_max": 11
+   "cola": 13,
+   "cruzado_racha": 17,
+   "cara_racha": 0,
+   "cola_racha": 23,
+   "cruzado_max": 17,
+   "cola_max": 23
   },
   {
    "pista": "33",
-   "cruzado": 8,
-   "cara": 11,
+   "cruzado": 10,
+   "cara": 13,
    "cola": 0,
-   "cruzado_racha": null,
-   "cara_racha": null,
-   "cola_racha": null,
-   "cruzado_max": 8,
+   "cruzado_racha": 17,
+   "cara_racha": 23,
+   "cola_racha": 0,
+   "cruzado_max": 17,
    "cola_max": 0
   }
  ],
